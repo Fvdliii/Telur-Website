@@ -1,0 +1,626 @@
+/* ==========================================================================
+   TelurQu Nusantara - Lapisan Animasi
+   Dimuat setelah style.css. Semua animasi otomatis dimatikan bagi pengguna
+   yang memilih "kurangi gerakan" (prefers-reduced-motion) di perangkatnya.
+   ========================================================================== */
+
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* --------------------------------------------------------------------------
+   1. Transisi halaman & progress scroll
+   -------------------------------------------------------------------------- */
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+main {
+  animation: pageIn 0.55s var(--ease-out) backwards;
+}
+
+body.is-leaving main {
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 300;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--p, 0));
+  background: linear-gradient(90deg, var(--accent-gold), var(--primary), #b45309);
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   2. Navbar
+   -------------------------------------------------------------------------- */
+.site-header {
+  transition: background-color var(--transition), border-color var(--transition),
+    box-shadow 0.3s ease;
+}
+
+.navbar {
+  transition: min-height 0.3s var(--ease-out);
+}
+
+.site-header.is-scrolled {
+  box-shadow: var(--shadow-md);
+}
+
+.site-header.is-scrolled .navbar {
+  min-height: 58px;
+}
+
+@keyframes eggWobble {
+  0%   { transform: rotate(0); }
+  25%  { transform: rotate(-14deg) scale(1.08); }
+  55%  { transform: rotate(10deg) scale(1.08); }
+  80%  { transform: rotate(-5deg); }
+  100% { transform: rotate(0); }
+}
+
+.brand:hover .brand-icon {
+  animation: eggWobble 0.7s var(--ease-out);
+}
+
+@keyframes badgeBump {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.55); }
+  100% { transform: scale(1); }
+}
+
+@keyframes cartWiggle {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(-14deg); }
+  45% { transform: rotate(11deg); }
+  70% { transform: rotate(-6deg); }
+}
+
+.cart-badge.bump {
+  animation: badgeBump 0.5s var(--ease-spring);
+}
+
+.icon-btn.cart-wiggle > span:first-child {
+  display: inline-block;
+  animation: cartWiggle 0.6s ease;
+}
+
+@keyframes spinOnce {
+  from { transform: rotate(0) scale(0.7); }
+  to   { transform: rotate(360deg) scale(1); }
+}
+
+.icon-btn.spin {
+  animation: spinOnce 0.55s var(--ease-out);
+}
+
+.nav-menu.is-open {
+  animation: menuDrop 0.3s var(--ease-out);
+}
+
+@keyframes menuDrop {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* --------------------------------------------------------------------------
+   3. Hero
+   -------------------------------------------------------------------------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(56px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero::before {
+  width: 420px;
+  height: 420px;
+  right: -90px;
+  top: -130px;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.55), transparent 68%);
+  translate: 0 var(--py, 0px);
+  animation: blobA 13s ease-in-out infinite alternate;
+}
+
+.hero::after {
+  width: 360px;
+  height: 360px;
+  left: -110px;
+  bottom: -150px;
+  background: radial-gradient(circle, rgba(217, 119, 6, 0.28), transparent 68%);
+  translate: 0 calc(var(--py, 0px) * -0.6);
+  animation: blobB 16s ease-in-out infinite alternate;
+}
+
+@keyframes blobA {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(-60px, 50px) scale(1.18); }
+}
+
+@keyframes blobB {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(70px, -40px) scale(1.2); }
+}
+
+@keyframes heroIn {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.hero-pill,
+.hero h1,
+.hero-desc,
+.hero-cta,
+.hero-stats {
+  animation: heroIn 0.85s var(--ease-out) backwards;
+}
+
+.hero-pill  { animation-delay: 0.05s; }
+.hero h1    { animation-delay: 0.15s; }
+.hero-desc  { animation-delay: 0.28s; }
+.hero-cta   { animation-delay: 0.4s; }
+.hero-stats { animation-delay: 0.52s; }
+
+@keyframes gradientMove {
+  from { background-position: 0% 50%; }
+  to   { background-position: 200% 50%; }
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, var(--primary), #f59e0b, #b45309, var(--primary));
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 7s linear infinite;
+}
+
+@keyframes heroVisualIn {
+  from { opacity: 0; transform: translateY(36px) scale(0.94) rotate(1.5deg); }
+  to   { opacity: 1; transform: none; }
+}
+
+.hero-visual {
+  animation: heroVisualIn 1s var(--ease-out) 0.2s backwards;
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-9px); }
+}
+
+.hero-float {
+  animation: floatY 7s ease-in-out infinite;
+}
+
+.hero-photo {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.3s ease-out;
+  background-color: var(--bg-cream);
+}
+
+@keyframes kenBurns {
+  from { transform: scale(1.04) translate(0, 0); }
+  to   { transform: scale(1.12) translate(-1.5%, -1.5%); }
+}
+
+.hero-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  animation: kenBurns 16s ease-in-out infinite alternate;
+}
+
+@keyframes shine {
+  0%   { transform: translateX(-130%); }
+  38%, 100% { transform: translateX(130%); }
+}
+
+.hero-photo-shine {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 36%, rgba(255, 255, 255, 0.34) 50%, transparent 64%);
+  transform: translateX(-130%);
+  animation: shine 6.5s ease-in-out 1.4s infinite;
+}
+
+.hero-chip {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.93);
+  color: #351f11;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.76rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(6px);
+  white-space: nowrap;
+}
+
+.hero-chip.chip-1 { top: 0.8rem;  left: 0.8rem;  animation: chipIn 0.7s var(--ease-spring) 1.0s backwards, chipFloat 5.2s ease-in-out 1.7s infinite; }
+.hero-chip.chip-2 { top: 0.8rem; right: 0.8rem; animation: chipIn 0.7s var(--ease-spring) 1.2s backwards, chipFloat 6.1s ease-in-out 1.9s infinite reverse; }
+.hero-chip.chip-3 { bottom: 0.8rem; left: 0.8rem; animation: chipIn 0.7s var(--ease-spring) 1.4s backwards, chipFloat 5.6s ease-in-out 2.1s infinite; }
+
+@keyframes chipIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.8); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes chipFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+
+.hero-promo-tag strong {
+  display: inline-block;
+  padding: 0.05rem 0.45rem;
+  border-radius: 6px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  animation: tagPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes tagPulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.07); }
+}
+
+.hero-stat strong span {
+  display: inline;
+  font: inherit;
+  color: inherit;
+}
+
+/* --------------------------------------------------------------------------
+   4. Reveal saat scroll
+   -------------------------------------------------------------------------- */
+.js-anim .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+  transition-delay: var(--rd, 0ms);
+  will-change: opacity, transform;
+}
+
+.js-anim .reveal.reveal-zoom  { transform: translateY(18px) scale(0.94); }
+.js-anim .reveal.reveal-left  { transform: translateX(-32px); }
+.js-anim .reveal.reveal-fast  { transition-duration: 0.45s; }
+
+.js-anim .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.section-header h2::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 4px;
+  margin-top: 0.6rem;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--accent-gold), var(--primary));
+  transition: width 0.9s var(--ease-out) 0.25s;
+}
+
+.section-header.in-view h2::after {
+  width: 64px;
+}
+
+/* --------------------------------------------------------------------------
+   5. Gambar: muncul halus saat selesai dimuat
+   -------------------------------------------------------------------------- */
+img.img-fx {
+  opacity: 0;
+  filter: blur(10px);
+  transition: opacity 0.7s ease, filter 0.7s ease, transform 0.35s ease;
+}
+
+img.img-fx.is-loaded {
+  opacity: 1;
+  filter: none;
+}
+
+.detail-image-wrap img {
+  transition: transform 0.6s var(--ease-out);
+}
+
+.detail-image-wrap:hover img {
+  transform: scale(1.05);
+}
+
+/* --------------------------------------------------------------------------
+   6. Kartu & komponen interaktif
+   -------------------------------------------------------------------------- */
+.category-emoji {
+  transition: transform 0.45s var(--ease-spring), background-color var(--transition);
+}
+
+.category-card:hover .category-emoji {
+  transform: translateY(-6px) rotate(-8deg) scale(1.18);
+  background-color: var(--primary-soft);
+}
+
+.product-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 255, 0.3) 50%, transparent 62%);
+  transform: translateX(-130%);
+  transition: transform 0.9s var(--ease-out);
+}
+
+.product-card:hover .product-thumb::after {
+  transform: translateX(130%);
+}
+
+.badge-floating {
+  transition: transform 0.35s var(--ease-spring);
+}
+
+.product-card:hover .badge-floating {
+  transform: scale(1.1) rotate(-3deg);
+}
+
+.feature-card,
+.testimonial-card {
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.feature-card:hover,
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+.feature-icon {
+  transition: transform 0.45s var(--ease-spring), background-color var(--transition);
+}
+
+.feature-card:hover .feature-icon {
+  transform: rotate(-9deg) scale(1.14);
+}
+
+.author-avatar {
+  transition: transform 0.4s var(--ease-spring);
+}
+
+.testimonial-card:hover .author-avatar {
+  transform: scale(1.12);
+}
+
+.qty-control button {
+  transition: transform 0.15s ease, background-color var(--transition);
+}
+
+.qty-control button:active {
+  transform: scale(0.85);
+}
+
+/* FAQ mulus (tanpa lonjakan tinggi) */
+.faq-answer {
+  display: block;
+  max-height: 0;
+  padding-bottom: 0;
+  opacity: 0;
+  overflow: hidden;
+  visibility: hidden;
+  transition: max-height 0.45s var(--ease-out), opacity 0.35s ease, padding-bottom 0.35s ease,
+    visibility 0s linear 0.45s;
+}
+
+.faq-item.is-open .faq-answer {
+  max-height: 420px;
+  padding-bottom: 1.1rem;
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.faq-item {
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.faq-item.is-open {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* --------------------------------------------------------------------------
+   7. Tombol: riak, umpan balik "ditambahkan", pulsa WhatsApp, kembali ke atas
+   -------------------------------------------------------------------------- */
+.btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn .ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  transform: scale(0);
+  animation: rippleOut 0.65s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes rippleOut {
+  to { transform: scale(1); opacity: 0; }
+}
+
+.btn.is-added {
+  background-color: var(--success) !important;
+  border-color: var(--success) !important;
+  color: #ffffff !important;
+  animation: popIn 0.45s var(--ease-spring);
+}
+
+@keyframes popIn {
+  0%   { transform: scale(0.92); }
+  60%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.fly-img {
+  position: fixed;
+  z-index: 400;
+  border-radius: 14px;
+  object-fit: cover;
+  pointer-events: none;
+  box-shadow: 0 12px 30px rgba(69, 36, 16, 0.35);
+  border: 2px solid #ffffff;
+}
+
+.floating-wa::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--wa-green);
+  z-index: -1;
+  animation: waRing 2.8s ease-out infinite;
+}
+
+@keyframes waRing {
+  0%   { transform: scale(1); opacity: 0.55; }
+  70%, 100% { transform: scale(1.35, 1.6); opacity: 0; }
+}
+
+.to-top {
+  position: fixed;
+  right: 1.15rem;
+  bottom: 4.9rem;
+  z-index: 89;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  color: var(--primary);
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  transform: translateY(14px) scale(0.85);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.35s var(--ease-spring), background-color var(--transition);
+}
+
+.to-top.is-shown {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.to-top:hover {
+  background-color: var(--primary-soft);
+}
+
+/* --------------------------------------------------------------------------
+   8. Toast & keranjang
+   -------------------------------------------------------------------------- */
+.toast {
+  animation: toastIn 0.5s var(--ease-spring) both;
+}
+
+.toast.is-leaving {
+  animation: toastOut 0.35s ease forwards;
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.92); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes toastOut {
+  to { opacity: 0; transform: translateY(14px) scale(0.96); }
+}
+
+.cart-item {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.cart-item.is-removing {
+  opacity: 0;
+  transform: translateX(44px) scale(0.97);
+}
+
+.cart-item-img {
+  transition: transform 0.35s var(--ease-spring);
+}
+
+.cart-item:hover .cart-item-img {
+  transform: scale(1.06) rotate(-1.5deg);
+}
+
+@keyframes valueFlash {
+  0%   { color: var(--primary); transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.summary-total strong,
+.summary-total span:last-child {
+  display: inline-block;
+}
+
+.is-flash {
+  animation: valueFlash 0.5s ease;
+}
+
+/* --------------------------------------------------------------------------
+   9. Hormati preferensi "kurangi gerakan"
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-anim .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  img.img-fx {
+    opacity: 1;
+    filter: none;
+  }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <defs>
+    <radialGradient id="g-0w1v93" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#FBF8F1"/>
+      <stop offset="100%" stop-color="#E6DEC8"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="#F7EFE2"/>
+  <circle cx="320" cy="235" r="175" fill="#FFFFFF" opacity="0.45"/>
+  
+      <g transform="translate(250,210) scale(0.9)">
+        <ellipse cx="0" cy="48" rx="34" ry="11" fill="#452410" opacity="0.16"/>
+        <path d="M0 -55c-24 0-40 34-40 60 0 24 18 42 40 42s40-18 40-42c0-26-16-60-40-60z" fill="url(#g-0w1v93)" stroke="#B0A48E" stroke-width="3.5"/>
+        
+        <ellipse cx="-11" cy="-22" rx="6" ry="12" transform="rotate(-18 -11 -22)" fill="#FFFFFF" opacity="0.5"/>
+      </g>
+    
+      <g transform="translate(335,195) scale(1)">
+        <ellipse cx="0" cy="48" rx="34" ry="11" fill="#452410" opacity="0.16"/>
+        <path d="M0 -55c-24 0-40 34-40 60 0 24 18 42 40 42s40-18 40-42c0-26-16-60-40-60z" fill="url(#g-0w1v93)" stroke="#B0A48E" stroke-width="3.5"/>
+        
+        <ellipse cx="-11" cy="-22" rx="6" ry="12" transform="rotate(-18 -11 -22)" fill="#FFFFFF" opacity="0.5"/>
+      </g>
+    
+      <g transform="translate(395,260) scale(0.88)">
+        <ellipse cx="0" cy="48" rx="34" ry="11" fill="#452410" opacity="0.16"/>
+        <path d="M0 -55c-24 0-40 34-40 60 0 24 18 42 40 42s40-18 40-42c0-26-16-60-40-60z" fill="url(#g-0w1v93)" stroke="#B0A48E" stroke-width="3.5"/>
+        
+        <ellipse cx="-11" cy="-22" rx="6" ry="12" transform="rotate(-18 -11 -22)" fill="#FFFFFF" opacity="0.5"/>
+      </g>
+    
+      <g transform="translate(285,285) scale(0.92)">
+        <ellipse cx="0" cy="48" rx="34" ry="11" fill="#452410" opacity="0.16"/>
+        <path d="M0 -55c-24 0-40 34-40 60 0 24 18 42 40 42s40-18 40-42c0-26-16-60-40-60z" fill="url(#g-0w1v93)" stroke="#B0A48E" stroke-width="3.5"/>
+        
+        <ellipse cx="-11" cy="-22" rx="6" ry="12" transform="rotate(-18 -11 -22)" fill="#FFFFFF" opacity="0.5"/>
+      </g>
+    
+  <rect x="20" y="420" width="600" height="40" rx="12" fill="#452410" opacity="0.08"/>
+  <text x="320" y="447" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#452410">Telur Puyuh Rebus Kupas</text>
+</svg>

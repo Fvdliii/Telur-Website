@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Produk - TelurQu Nusantara</title>
+  <meta name="description" content="Lihat detail produk telur, pilihan varian satuan (butir, kg, tray, peti), dan harga grosir otomatis di TelurQu Nusantara." />
+  <meta property="og:title" content="Detail Produk - TelurQu Nusantara" />
+  <meta property="og:description" content="Informasi lengkap produk telur segar beserta pilihan kemasan dan diskon grosir." />
+  <meta property="og:type" content="product" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="TelurQu Nusantara" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <script>
+    if (localStorage.getItem("telurqu_theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    }
+  </script>
+  <script src="js/app.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/produk.js" defer></script>
+</head>
+<body data-page="katalog">
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <a href="katalog.html">Katalog Telur</a>
+          <span aria-hidden="true">/</span>
+          <span id="breadcrumb-product-name" aria-current="page">Detail Produk</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" id="product-detail-container" aria-live="polite">
+        <!-- Skeleton awal saat memuat data produk -->
+        <div class="detail-grid" aria-hidden="true">
+          <div class="skeleton" style="width:100%;aspect-ratio:4/3;border-radius:var(--radius-lg);"></div>
+          <div class="panel-card" style="display:flex;flex-direction:column;gap:0.9rem;">
+            <div class="skeleton skeleton-line short"></div>
+            <div class="skeleton skeleton-line" style="height:28px;"></div>
+            <div class="skeleton skeleton-line"></div>
+            <div class="skeleton skeleton-line"></div>
+            <div class="skeleton skeleton-line short" style="height:44px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="related-section" class="section section-cream" hidden aria-labelledby="heading-related">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="heading-related">Produk Terkait Lainnya</h2>
+          <p>Pilihan telur lain dalam kategori yang sama.</p>
+        </div>
+        <div id="related-products-grid" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>

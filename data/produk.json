@@ -1,0 +1,808 @@
+[
+  {
+    "id": 1,
+    "nama": "Telur Ayam Ras Cokelat Segar",
+    "slug": "telur-ayam-ras-cokelat-segar",
+    "kategori": "Ayam Ras",
+    "deskripsi": "Telur ayam ras cokelat pilihan dengan cangkang tebal, kuning telur cerah, dan dipanen setiap pagi langsung dari kandang mitra peternak.",
+    "harga": 2000,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 140,
+    "berat_gram": 62,
+    "gambar": "images/produk-1.jpg",
+    "badge": "Terlaris",
+    "rating": 4.9,
+    "terjual": 1240,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 15,
+      "diskon_persen": 7
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 62,
+        "harga": 2000
+      },
+      {
+        "nama": "1 Kg (±16 butir)",
+        "satuan": "kg",
+        "isi": 16,
+        "berat_gram": 1000,
+        "harga": 28500
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 1850,
+        "harga": 51000
+      },
+      {
+        "nama": "1 Peti (180 butir)",
+        "satuan": "peti",
+        "isi": 180,
+        "berat_gram": 11000,
+        "harga": 295000
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nama": "Telur Ayam Ras Putih",
+    "slug": "telur-ayam-ras-putih",
+    "kategori": "Ayam Ras",
+    "deskripsi": "Telur ayam ras bercangkang putih bersih dengan tekstur putih telur lebih kental, cocok untuk kebutuhan baking, kue kering, dan masakan harian.",
+    "harga": 1900,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 85,
+    "berat_gram": 58,
+    "gambar": "images/produk-2.jpg",
+    "badge": "Baru",
+    "rating": 4.8,
+    "terjual": 540,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 15,
+      "diskon_persen": 6
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 58,
+        "harga": 1900
+      },
+      {
+        "nama": "1 Kg (±17 butir)",
+        "satuan": "kg",
+        "isi": 17,
+        "berat_gram": 1000,
+        "harga": 27500
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 1800,
+        "harga": 48500
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nama": "Telur Ayam Kampung Asli",
+    "slug": "telur-ayam-kampung-asli",
+    "kategori": "Ayam Kampung",
+    "deskripsi": "Telur ayam kampung asli dari ayam umbaran alami. Memiliki kuning telur oranye pekat, rasa lebih gurih, dan tidak berbau amis.",
+    "harga": 3500,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 90,
+    "berat_gram": 45,
+    "gambar": "images/produk-3.jpg",
+    "badge": "Terlaris",
+    "rating": 4.9,
+    "terjual": 980,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 45,
+        "harga": 3500
+      },
+      {
+        "nama": "Pack 10 Butir",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 450,
+        "harga": 32000
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 1350,
+        "harga": 92000
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nama": "Telur Ayam Kampung Muda (Jamu)",
+    "slug": "telur-ayam-kampung-muda-jamu",
+    "kategori": "Ayam Kampung",
+    "deskripsi": "Telur pertama ayam kampung muda berukuran mungil dengan nutrisi padat, sangat digemari untuk campuran jamu tradisional dan STMJ.",
+    "harga": 3800,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 40,
+    "berat_gram": 38,
+    "gambar": "images/produk-4.jpg",
+    "badge": null,
+    "rating": 4.8,
+    "terjual": 310,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 38,
+        "harga": 3800
+      },
+      {
+        "nama": "Kemasan 10 Butir (butir)",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 380,
+        "harga": 35000
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nama": "Telur Bebek Segar Angon",
+    "slug": "telur-bebek-segar-angon",
+    "kategori": "Bebek & Puyuh",
+    "deskripsi": "Telur bebek segar bercangkang biru kehijauan dengan kuning telur besar dan kaya rasa. Ideal untuk martabak, kue lapis, maupun bahan telur asin.",
+    "harga": 3700,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 75,
+    "berat_gram": 70,
+    "gambar": "images/produk-5.jpg",
+    "badge": "Terlaris",
+    "rating": 4.9,
+    "terjual": 760,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 7
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 70,
+        "harga": 3700
+      },
+      {
+        "nama": "Pack 10 Butir",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 700,
+        "harga": 34000
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 2100,
+        "harga": 98000
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nama": "Telur Puyuh Segar Pilihan",
+    "slug": "telur-puyuh-segar-pilihan",
+    "kategori": "Bebek & Puyuh",
+    "deskripsi": "Telur puyuh segar bercorak alami yang disortir bersih. Favorit untuk sate angkringan, sop puyuh, balado, dan bekal anak.",
+    "harga": 600,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 110,
+    "berat_gram": 11,
+    "gambar": "images/produk-6.jpg",
+    "badge": null,
+    "rating": 4.7,
+    "terjual": 640,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 30,
+      "diskon_persen": 10
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 11,
+        "harga": 600
+      },
+      {
+        "nama": "500 Gram (±45 butir)",
+        "satuan": "kg",
+        "isi": 45,
+        "berat_gram": 500,
+        "harga": 21000
+      },
+      {
+        "nama": "1 Kg (±90 butir)",
+        "satuan": "kg",
+        "isi": 90,
+        "berat_gram": 1000,
+        "harga": 40000
+      },
+      {
+        "nama": "1 Peti (300 butir)",
+        "satuan": "peti",
+        "isi": 300,
+        "berat_gram": 3300,
+        "harga": 128000
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nama": "Telur Asin Masir Brebes Matang",
+    "slug": "telur-asin-masir-brebes-matang",
+    "kategori": "Olahan",
+    "deskripsi": "Telur asin rebus khas Brebes dengan teknik perendaman abu gosok & garam laut selama 14 hari. Kuning telur berminyak, masir, dan gurih pas.",
+    "harga": 4800,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 95,
+    "berat_gram": 70,
+    "gambar": "images/produk-7.jpg",
+    "badge": "Terlaris",
+    "rating": 4.9,
+    "terjual": 1120,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 70,
+        "harga": 4800
+      },
+      {
+        "nama": "Box 6 Butir",
+        "satuan": "butir",
+        "isi": 6,
+        "berat_gram": 420,
+        "harga": 27000
+      },
+      {
+        "nama": "Box 10 Butir",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 700,
+        "harga": 44000
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 2100,
+        "harga": 125000
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "nama": "Telur Asin Bakar Aroma Asap",
+    "slug": "telur-asin-bakar-aroma-asap",
+    "kategori": "Olahan",
+    "deskripsi": "Telur asin panggang dengan aroma smokey khas sabut kelapa, lebih tahan lama hingga 2 minggu di suhu ruang tanpa pengawet.",
+    "harga": 5300,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 60,
+    "berat_gram": 68,
+    "gambar": "images/produk-8.jpg",
+    "badge": "Baru",
+    "rating": 4.8,
+    "terjual": 415,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 68,
+        "harga": 5300
+      },
+      {
+        "nama": "Kemasan 6 Butir (butir)",
+        "satuan": "butir",
+        "isi": 6,
+        "berat_gram": 410,
+        "harga": 30000
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nama": "Telur Pindang Kecap Rempah",
+    "slug": "telur-pindang-kecap-rempah",
+    "kategori": "Olahan",
+    "deskripsi": "Telur ayam pindang yang dimasak perlahan bersama daun salam, lengkuas, kulit bawang, dan kecap manis pilihan hingga bumbu meresap sempurna.",
+    "harga": 4300,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 50,
+    "berat_gram": 63,
+    "gambar": "images/produk-9.jpg",
+    "badge": null,
+    "rating": 4.8,
+    "terjual": 390,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 10
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 63,
+        "harga": 4300
+      },
+      {
+        "nama": "Kemasan Vacum 6 Butir",
+        "satuan": "butir",
+        "isi": 6,
+        "berat_gram": 380,
+        "harga": 24000
+      },
+      {
+        "nama": "Kemasan Vacum 12 Butir",
+        "satuan": "butir",
+        "isi": 12,
+        "berat_gram": 760,
+        "harga": 46000
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nama": "Telur Pindang Puyuh Bumbu Bacem",
+    "slug": "telur-pindang-puyuh-bacem",
+    "kategori": "Olahan",
+    "deskripsi": "Telur puyuh kupas bumbu bacem manis gurih siap saji atau ditusuk menjadi sate pindang. Praktis untuk lauk rumah dan usaha angkringan.",
+    "harga": 1000,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 45,
+    "berat_gram": 13,
+    "gambar": "images/produk-10.jpg",
+    "badge": "Baru",
+    "rating": 4.7,
+    "terjual": 265,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 20,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 13,
+        "harga": 1000
+      },
+      {
+        "nama": "Kemasan 30 Butir (tray)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 400,
+        "harga": 28000
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nama": "Telur Omega-3 Rendah Kolesterol",
+    "slug": "telur-omega-3-rendah-kolesterol",
+    "kategori": "Omega-3 & Organik",
+    "deskripsi": "Dihasilkan dari ayam petelur yang diberi pakan kaya biji rami dan minyak ikan alami. Mengandung Omega-3 tinggi, vitamin E, dan rendah kolesterol.",
+    "harga": 3600,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 70,
+    "berat_gram": 62,
+    "gambar": "images/produk-11.jpg",
+    "badge": "Terlaris",
+    "rating": 4.9,
+    "terjual": 870,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 7
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 62,
+        "harga": 3600
+      },
+      {
+        "nama": "Pack 10 Butir",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 620,
+        "harga": 34000
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 1860,
+        "harga": 96000
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nama": "Telur Organik Free-Range Bersertifikat",
+    "slug": "telur-organik-free-range",
+    "kategori": "Omega-3 & Organik",
+    "deskripsi": "Telur 100% organik bebas antibiotik, bebas hormon sintetis, dan berasal dari ayam yang bebas berkeliaran di padang hijau.",
+    "harga": 4200,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 55,
+    "berat_gram": 60,
+    "gambar": "images/produk-12.jpg",
+    "badge": "Organik",
+    "rating": 4.9,
+    "terjual": 510,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 60,
+        "harga": 4200
+      },
+      {
+        "nama": "Pack 10 Butir",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 600,
+        "harga": 39000
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 1800,
+        "harga": 112000
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "nama": "Telur Bebek Organik Pakan Alami",
+    "slug": "telur-bebek-organik-pakan-alami",
+    "kategori": "Omega-3 & Organik",
+    "deskripsi": "Telur bebek organik dari peternakan bebas pestisida di area persawahan alami. Kaya protein dan cocok untuk MPASI maupun konsumsi keluarga sehat.",
+    "harga": 4500,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 0,
+    "berat_gram": 70,
+    "gambar": "images/produk-13.jpg",
+    "badge": "Organik",
+    "rating": 4.8,
+    "terjual": 295,
+    "tersedia": false,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 7
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 70,
+        "harga": 4500
+      },
+      {
+        "nama": "Kemasan 10 Butir (butir)",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 700,
+        "harga": 42000
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "nama": "Telur Curah Warung (Peti Kayu 10 Kg)",
+    "slug": "telur-curah-warung-peti-10kg",
+    "kategori": "Grosir & Curah",
+    "deskripsi": "Paket telur ayam ras curah ukuran campur standar warung sembako dalam peti kayu kuat isi ±165 butir. Siap jual eceran dengan margin menarik.",
+    "harga": 265000,
+    "satuan": "peti",
+    "isi_per_satuan": 165,
+    "stok": 35,
+    "berat_gram": 10000,
+    "gambar": "images/produk-14.jpg",
+    "badge": "Grosir",
+    "rating": 4.9,
+    "terjual": 680,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 3,
+      "diskon_persen": 5
+    }
+  },
+  {
+    "id": 15,
+    "nama": "Telur Curah Katering & Bakery (Jumbo)",
+    "slug": "telur-curah-katering-bakery-jumbo",
+    "kategori": "Grosir & Curah",
+    "deskripsi": "Telur ayam ras grade jumbo pilihan (65-70g per butir) khusus toko roti, martabak, dan katering. Rasio kuning dan putih telur lebih melimpah.",
+    "harga": 140000,
+    "satuan": "kg",
+    "isi_per_satuan": 75,
+    "stok": 40,
+    "berat_gram": 5000,
+    "gambar": "images/produk-15.jpg",
+    "badge": "Grosir",
+    "rating": 4.9,
+    "terjual": 490,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 3,
+      "diskon_persen": 6
+    },
+    "varian": [
+      {
+        "nama": "5 Kg (±75 butir)",
+        "satuan": "kg",
+        "isi": 75,
+        "berat_gram": 5000,
+        "harga": 140000
+      },
+      {
+        "nama": "1 Peti 15 Kg (±225 butir)",
+        "satuan": "peti",
+        "isi": 225,
+        "berat_gram": 15000,
+        "harga": 405000
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "nama": "Telur Ayam Arab Putih Premium",
+    "slug": "telur-ayam-arab-putih-premium",
+    "kategori": "Ayam Kampung",
+    "deskripsi": "Telur ayam arab bercangkang putih kekuningan dengan cita rasa menyerupai ayam kampung namun ukuran lebih seragam. Ideal untuk lauk & jamu.",
+    "harga": 2800,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 0,
+    "berat_gram": 43,
+    "gambar": "images/produk-16.jpg",
+    "badge": null,
+    "rating": 4.7,
+    "terjual": 220,
+    "tersedia": false,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 7
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 43,
+        "harga": 2800
+      },
+      {
+        "nama": "Kemasan 30 Butir (tray)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 1300,
+        "harga": 78000
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "nama": "Telur Asin Mentah Siap Kukus",
+    "slug": "telur-asin-mentah-siap-kukus",
+    "kategori": "Olahan",
+    "deskripsi": "Telur bebek asin mentah hasil pemeraman 12 hari yang siap dikukus atau direbus sendiri di rumah agar tersaji hangat dan segar.",
+    "harga": 4500,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 70,
+    "berat_gram": 70,
+    "gambar": "images/produk-17.jpg",
+    "badge": "Baru",
+    "rating": 4.8,
+    "terjual": 340,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 70,
+        "harga": 4500
+      },
+      {
+        "nama": "Pack 6 Butir",
+        "satuan": "butir",
+        "isi": 6,
+        "berat_gram": 420,
+        "harga": 25000
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 2100,
+        "harga": 115000
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "nama": "Telur Ayam Kampung Omega-3",
+    "slug": "telur-ayam-kampung-omega-3",
+    "kategori": "Omega-3 & Organik",
+    "deskripsi": "Perpaduan kebaikan telur ayam kampung umbaran dengan pakan bernutrisi Omega-3 tinggi. Cocok untuk MPASI anak dan pemulihan stamina.",
+    "harga": 4500,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 50,
+    "berat_gram": 48,
+    "gambar": "images/produk-18.jpg",
+    "badge": "Favorit",
+    "rating": 4.9,
+    "terjual": 460,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 10,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 48,
+        "harga": 4500
+      },
+      {
+        "nama": "Pack 10 Butir",
+        "satuan": "butir",
+        "isi": 10,
+        "berat_gram": 480,
+        "harga": 42000
+      },
+      {
+        "nama": "1 Tray (30 butir)",
+        "satuan": "tray",
+        "isi": 30,
+        "berat_gram": 1440,
+        "harga": 120000
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "nama": "Telur Puyuh Rebus Kupas Siap Masak",
+    "slug": "telur-puyuh-rebus-kupas",
+    "kategori": "Bebek & Puyuh",
+    "deskripsi": "Telur puyuh segar yang sudah direbus matang dan dikupas bersih higienis dalam kemasan vakum. Hemat waktu untuk katering dan masakan harian.",
+    "harga": 650,
+    "satuan": "butir",
+    "isi_per_satuan": 1,
+    "stok": 65,
+    "berat_gram": 10,
+    "gambar": "images/produk-19.jpg",
+    "badge": "Baru",
+    "rating": 4.8,
+    "terjual": 380,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 25,
+      "diskon_persen": 8
+    },
+    "varian": [
+      {
+        "nama": "1 Butir (Eceran)",
+        "satuan": "butir",
+        "isi": 1,
+        "berat_gram": 10,
+        "harga": 650
+      },
+      {
+        "nama": "Kemasan 50 Butir (kg)",
+        "satuan": "kg",
+        "isi": 50,
+        "berat_gram": 500,
+        "harga": 26000
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "nama": "Telur Curah Usaha Martabak & Roti (Peti 20 Kg)",
+    "slug": "telur-curah-usaha-martabak-20kg",
+    "kategori": "Grosir & Curah",
+    "deskripsi": "Paket telur curah ekonomis isi ±320 butir dalam peti kayu kokoh untuk kebutuhan harian pedagang martabak, warung makan, dan toko kue.",
+    "harga": 515000,
+    "satuan": "peti",
+    "isi_per_satuan": 320,
+    "stok": 20,
+    "berat_gram": 20000,
+    "gambar": "images/produk-20.jpg",
+    "badge": "Grosir",
+    "rating": 4.9,
+    "terjual": 410,
+    "tersedia": true,
+    "grosir": {
+      "min_qty": 2,
+      "diskon_persen": 5
+    }
+  }
+]

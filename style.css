@@ -1,0 +1,13 @@
+/*
+Theme Name: TelurQu Nusantara
+Theme URI: https://telurqunusantara.id
+Author: TelurQu Nusantara
+Description: Tema toko telur segar (katalog, keranjang, voucher, checkout WhatsApp, pembayaran QRIS) dengan foto produk dan animasi. Halaman Beranda, Katalog, Produk, Keranjang, dan Tentang dibuat otomatis saat tema diaktifkan.
+Version: 1.0.0
+Requires at least: 5.8
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+Text Domain: telurqu
+*/
+/* Gaya utama ada di css/style.css dan css/animations.css (dimuat oleh functions.php). */

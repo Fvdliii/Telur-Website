@@ -1,0 +1,78 @@
+{
+  "nama_toko": "TelurQu Nusantara",
+  "tagline": "Segar dari Peternak Lokal ke Meja Anda",
+  "deskripsi_singkat": "Pusat penjualan telur segar berkualitas untuk rumah tangga, warung, katering, dan pelaku usaha kuliner di seluruh Indonesia.",
+  "nomor_wa": "6285342910776",
+  "nomor_wa_tampil": "+62 853-4291-0776",
+  "email": "halo@telurqunusantara.id",
+  "alamat": "Jl. Raya Peternakan No. 48, Kec. Sukmajaya, Kota Depok, Jawa Barat 16412",
+  "jam_buka": [
+    {
+      "hari": "Senin - Sabtu",
+      "jam": "06.00 - 20.00 WIB"
+    },
+    {
+      "hari": "Minggu & Hari Libur",
+      "jam": "07.00 - 17.00 WIB"
+    }
+  ],
+  "sosmed": {
+    "instagram": "https://instagram.com/telurqunusantara",
+    "facebook": "https://facebook.com/telurqunusantara",
+    "tiktok": "https://tiktok.com/@telurqunusantara"
+  },
+  "ongkir": [
+    {
+      "id": "ambil_toko",
+      "nama": "Ambil di Toko (Self Pickup)",
+      "estimasi": "Siap diambil dalam 1 jam",
+      "biaya": 0,
+      "butuh_alamat": false
+    },
+    {
+      "id": "kurir_lokal",
+      "nama": "Kurir Instan Toko (Dalam Kota)",
+      "estimasi": "Tiba hari yang sama (2-4 jam)",
+      "biaya": 12000,
+      "butuh_alamat": true
+    },
+    {
+      "id": "kurir_ekspedisi",
+      "nama": "Kargo Peti Aman (Luar Kota)",
+      "estimasi": "Estimasi 1-3 hari kerja",
+      "biaya": 28000,
+      "butuh_alamat": true
+    }
+  ],
+  "gratis_ongkir_min": 350000,
+  "voucher": [
+    {
+      "kode": "TELURHEMAT10",
+      "tipe": "persen",
+      "nilai": 10,
+      "min_belanja": 100000,
+      "keterangan": "Diskon 10% untuk belanja minimal Rp 100.000"
+    },
+    {
+      "kode": "WARUNG25",
+      "tipe": "nominal",
+      "nilai": 25000,
+      "min_belanja": 300000,
+      "keterangan": "Potongan Rp 25.000 untuk belanja minimal Rp 300.000"
+    },
+    {
+      "kode": "PELANGGANBARU",
+      "tipe": "nominal",
+      "nilai": 10000,
+      "min_belanja": 50000,
+      "keterangan": "Potongan Rp 10.000 untuk minimal belanja Rp 50.000"
+    }
+  ],
+  "qris": {
+    "aktif": true,
+    "nama_merchant": "TelurQu Nusantara (DANA)",
+    "nmid": "",
+    "gambar": "images/qris-merchant.png",
+    "petunjuk": "Scan dengan DANA, GoPay, OVO, ShopeePay, m-banking, atau e-wallet apa pun yang mendukung QRIS."
+  }
+}
